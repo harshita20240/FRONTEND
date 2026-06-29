@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simple Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>📊 Dashboard</h2>
+    <nav>
+      <ul>
+        <li onclick="switchPage('dashboard')">🏠 Home</li>
+        <li onclick="switchPage('profile')">👤 Profile</li>
+        <li onclick="switchPage('messages')">💬 Messages</li>
+        <li onclick="switchPage('history')">🕒 History</li>
+        <li onclick="switchPage('task')"> ✔   Task</li>
+        <li onclick="switchPage('Community')">👥 Community</li>
+        <li onclick="switchPage('setting')"> ⚙ Setting</li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="content">
+
+    <!-- Dashboard Page -->
+    <section id="dashboard" class="page active">
+      <header class="topbar">
+        <h1>Welcome, Morgan Oakley (@morgan)</h1>
+        <div class="actions">
+          <button>New</button>
+          <button>Upload</button>
+          <button>Share</button>
+        </div>
+      </header>
+
+      <h2>Your Projects</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Super Cool Project</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <div class="card-actions">
+            <button onclick="likeProject(this)">⭐</button>
+            <button>👁️</button>
+            <button>💡</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Impossible App</h3>
+          <p>Vestibulum ante ipsum primis in faucibus orci luctus.</p>
+          <div class="card-actions">
+            <button onclick="likeProject(this)">⭐</button>
+            <button>👁️</button>
+            <button>💡</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Easy Peasy App</h3>
+          <p>Etiam cursus eros ac efficitur fringilla</p>
+            <button onclick="likeProject(this)">⭐</button>
+            <button>👁️</button>
+            <button>💡</button>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Less Cool Project</h3>
+        <p>Nullam condimentum ipsum et lectus</p>
+        <div class="card-action">
+            <button onclick="likeProject(this)">⭐</button>
+            <button>👁️</button>
+            <button>💡</button>
+            </div>
+      </div>
+      </div>
+
+      <div class="info-section">
+        <div class="announcements">
+          <h3>📢 Announcements</h3>
+          <ul>
+            <li><strong>Site Maintenance:</strong> Scheduled for Sunday 12AM</li>
+            <li><strong>Community Share Day:</strong> Join and share ideas</li>
+            <li><strong>Privacy Update: </strong>Phasellus efficitur nis</li>
+          </ul> 
+        </div>
+        <div class="trending">
+          <h3>🔥 Trending</h3>
+          <ul>
+            <li>@tegan - World Peace Builder</li>
+            <li>@kendall - Life Changing App</li>
+            <li>@kendail - Life Changing App</li>
+            <li>@alex - No Traffic Maker</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile Page -->
+    <section id="profile" class="page">
+      
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile - Morgan Oakley</title>
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+  <div class="profile-container">
+    <h2>👤 Profile</h2>
+
+    <div class="profile-header">
+      <img src="https://i.pravatar.cc/120?img=5" alt="Profile Picture" class="avatar">
+      <div class="user-info">
+        <h3>Morgan Oakley</h3>
+        <p>@morgan</p>
+        <p>📍 San Francisco, USA</p>
+        <p>Joined: January 2023</p>
+        <div class="profile-buttons">
+          <button class="edit-btn">✏️ Edit Profile</button>
+          <button class="logout-btn">🚪 Logout</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile-stats">
+      <div class="stat-card">
+        <h4>12</h4>
+        <p>Projects</p>
+      </div>
+      <div class="stat-card">
+        <h4>4</h4>
+        <p>Teams</p>
+      </div>
+      <div class="stat-card">
+        <h4>112</h4>
+        <p>Followers</p>
+      </div>
+      <div class="stat-card">
+        <h4>8</h4>
+        <p>Achievements</p>
+      </div>
+    </div>
+
+    <div class="about-me">
+      <h3>📝 About Me</h3>
+      <p>
+        Hi! I'm Morgan, a passionate full-stack developer with a love for intuitive UI design and impactful web apps. 
+        I specialize in building fast, responsive interfaces and love collaborating on open-source projects. 
+        Currently exploring AI integrations with frontend frameworks.
+      </p>
+    </div>
+
+    
+  <div class="profile-stats">
+    <h3>📊 Your Project Stats</h3>
+    <ul>
+      <li>Total Projects: <strong>12</strong></li>
+      <li>Ongoing: <strong>5</strong></li>
+      <li>Completed: <strong>7</strong></li>
+      <li>Shared Projects: <strong>4</strong></li>
+    </ul>
+  </div>
+
+    <div class="skills-section">
+      <h3>💼 Skills</h3>
+      <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>React</span>
+        <span>Node.js</span>
+        <span>Figma</span>
+        <span>Tailwind CSS</span>
+        <span>MongoDB</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
+    </section>
+
+    <!-- Messages Page -->
+    <section id="messages" class="page">
+      <div class="messages-page">
+  <h2>💬 Your Messages</h2>
+
+  <div class="chat-box">
+    <div class="message incoming">
+      <p><strong>@tegan:</strong> Hey Morgan! Your project is 🔥</p>
+      <span class="timestamp">09 Sep, 10:15 AM</span>
+    </div>
+
+    <div class="message outgoing">
+      <p><strong>You:</strong> Thanks a lot! 😊 Let’s team up next sprint?</p>
+      <span class="timestamp">09 Sep, 10:17 AM</span>
+    </div>
+
+    <div class="message incoming">
+      <p><strong>@kendall:</strong> Uploaded new designs to “Life Changing App” 🚀</p>
+      <span class="timestamp">08 Sep, 9:00 PM</span>
+    </div>
+
+    <div class="message system">
+      <p>🔔 You received 3 new follower requests</p>
+      <span class="timestamp">08 Sep, 7:30 PM</span>
+    </div>
+  </div>
+
+  <div class="new-message">
+    <input type="text" placeholder="Type a message..." />
+    <button>Send</button>
+  </div>
+</div>
+
+    </section>
+
+    <!-- History Page -->
+    <section id="history" class="page">
+      <h1>🕒 History</h1>
+      <ul>
+        <li>✅ Created "Super Cool Project"</li>
+        <li>✏️ Edited "Impossible App"</li>
+        <li>💬 Commented on "Life Changing App"</li>
+      </ul>
+      <div class="history-page">
+  <h2>📜 Activity </h2>
+
+  <div class="filter-bar">
+    <label>Filter by: </label>
+    <select>
+      <option>All</option>
+      <option>This Week</option>
+      <option>This Month</option>
+      <option>Last 3 Months</option>
+    </select>
+  </div>
+
+  <ul class="activity-list">
+    <li><strong>09 Sep 2025:</strong> Shared project “Easy Peasy App”</li>
+    <li><strong>08 Sep 2025:</strong> Updated task in “Impossible App”</li>
+    <li><strong>07 Sep 2025:</strong> Created “Super Cool Project”</li>
+    <li><strong>06 Sep 2025:</strong> Uploaded new resources</li>
+    <li><strong>04 Sep 2025:</strong> Joined a new team: @kendall, @alex</li>
+    <li><strong>02 Sep 2025:</strong> Commented on “World Peace Builder”</li>
+    <li><strong>30 Aug 2025:</strong> Completed milestone “MVP Design”</li>
+    <li><strong>28 Aug 2025:</strong> Logged in from new device (Mac)</li>
+  </ul>
+
+  <h3>📈 Weekly Contribution</h3>
+  <img src="https://quickchart.io/chart?c={type:'bar',data:{labels:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],datasets:[{label:'Contributions',data:[2,1,3,5,4,2,1]}]}}" alt="Weekly Graph">
+</div>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
